@@ -1,6 +1,6 @@
 # ADE Podcast
 
-ADE Podcast 1.0.3: automatischer Podcast-Kameraschnitt für Adobe Premiere Pro 27.0 unter Windows x64.
+ADE Podcast 1.0.4: automatischer Podcast-Kameraschnitt für Adobe Premiere Pro 27.0 unter Windows x64.
 
 **[Aktuellen Installer herunterladen](https://github.com/pmeichsner/ade-podcast-releases/releases/latest)**
 
@@ -8,7 +8,7 @@ ADE Podcast 1.0.3: automatischer Podcast-Kameraschnitt für Adobe Premiere Pro 2
 
 1. Projekte speichern und Premiere Pro schließen.
 2. Eine bisher im UXP Developer Tool geladene ADE-Podcast-Instanz entladen.
-3. Die Datei **ADE-Podcast-1.0.3-Setup-x64.exe** aus dem Release starten.
+3. Die Datei **ADE-Podcast-1.0.4-Setup-x64.exe** aus dem Release starten.
 4. Premiere öffnen und **Fenster → UXP Plugins → ADE Podcast** wählen.
 
 Voraussetzungen: Premiere Pro 27.0, Creative Cloud Desktop und Windows x64 mit .NET Framework 4.8. Panel, lokale Engine und Adobe-Brücke sind im Installer enthalten. ADE Captions und das UXP Developer Tool werden zum Betrieb nicht benötigt.
@@ -23,6 +23,7 @@ Synchronisierte Kameraspuren und separate Mikrofonspuren zuordnen, die aktive Se
 - Audiospuren bleiben erhalten. Die Audioanalyse läuft lokal und verwendet gefilterte Pegel; den erzeugten Rohschnitt vor dem Export prüfen.
 - Mehrere Mikrofonspuren können derselben Kameragruppe zugeordnet werden, zum Beispiel die zwei Hosts einer gemeinsamen Kamera.
 - Die zusätzliche Totale folgt unregelmäßigen Abständen und dauert 7–22 Sekunden. Überschneidungen müssen anhalten, und die Totale bleibt anschließend als Reaktionsbild stehen.
+- Automatische Updateprüfung alle fünf Minuten bei geschlossenem Premiere.
 
 Jede Kamera muss die ganze Sequenz ohne Lücken abdecken. Mehrere Mikrofone derselben Kameragruppe teilen sich deren Nahaufnahme; bei mehreren Kameras mit demselben Namen verwendet ADE Podcast die erste zugeordnete Kamera.
 
